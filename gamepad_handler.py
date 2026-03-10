@@ -102,6 +102,15 @@ class GamepadHandler():
             self.gamepad.set_rumble(new_force, new_duration)
 
     def drive_mode_dpad(self):
+
+        # calculate direction based on angle
+        #         90(3)
+        #   135(4) |  45(2)
+        # 180(5)---+----Angle=0(dir=1)
+        #   225(6) |  315(8)
+        #         270(7)
+        # rover.move(dir, speed)  dir: 1-8, speed: 0-100
+        
         if self.gamepad.data['dpad_up'] and self.gamepad.data['dpad_left']:
             rover.move(4)
         elif self.gamepad.data['dpad_up'] and self.gamepad.data['dpad_right']:

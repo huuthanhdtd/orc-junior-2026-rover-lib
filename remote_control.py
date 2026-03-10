@@ -183,34 +183,48 @@ class RemoteControlMode():
         if self._cmd_handlers.get(self._cmd) != None:
             self._cmd_handlers[self._cmd]()
         elif self._cmd == BTN_FORWARD:
-            s = self._speed*2
+            s = self._speed + 20
             if s > 100:
                 s = 100
-            rover.forward(s)
+            rover.set_wheel_speed(s, -s)
+            # rover.forward(s)
 
         elif self._cmd == BTN_BACKWARD:
-            s = self._speed*2
+            s = self._speed + 20
             if s > 100:
                 s = 100
-            rover.backward(s)
+            rover.set_wheel_speed(-s, s)
+            # rover.backward(s)
 
         elif self._cmd == BTN_LEFT:
-            rover.turn_left(self._speed)
+            s = self._speed * 2
+            if s > 100:
+                s = 100
+            rover.set_wheel_speed(-s, -s)
+            # rover.turn_left(s)
 
         elif self._cmd == BTN_RIGHT:
-            rover.turn_right(self._speed)
+            s = self._speed * 2
+            if s > 100:
+                s = 100
+            rover.set_wheel_speed(s, s)
+            # rover.turn_right(s)
 
         elif self._cmd == MOVE1:
-            rover.turn_right(self._speed)
+            rover.set_wheel_speed(self._speed, self._speed)
+            # rover.turn_right(self._speed)
             
         elif self._cmd == MOVE5:
-            rover.turn_left(self._speed)
+            rover.set_wheel_speed(-self._speed, -self._speed)
+            # rover.turn_left(self._speed)
             
         elif self._cmd == MOVE3:
-            rover.forward(self._speed)
+            rover.set_wheel_speed(self._speed, -self._speed)
+            # rover.forward(self._speed)
             
         elif self._cmd == MOVE7:
-            rover.backward(self._speed)
+            rover.set_wheel_speed(-self._speed, self._speed)
+            # rover.backward(self._speed)
             
         elif self._cmd == MOVE2:
             rover.set_wheel_speed(self._speed, self._speed/2)

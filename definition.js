@@ -1,5 +1,5 @@
 
-const ColorBlock = '#cb2026';
+const ColorBlock = '#203fcb';
 const ImgUrl = 'https://ohstem-public.s3.ap-southeast-1.amazonaws.com/extensions/AITT-VN/yolobit_extension_robocon_rover/images/';
 
 Blockly.Blocks['robocon_follow_line_until_cross'] = {

@@ -1,6 +1,6 @@
 {
-    "name": "ROBOCON",
-    "description": "Thư viện khối lệnh bổ sung cho thi đấu Robocon của robot Rover",
+    "name": "ROBOCON J",
+    "description": "Thư viện khối lệnh bổ sung cho thi đấu Robocon của robot Rover - TH Trần Văn Dư",
     "libs": [
         "robocon.py",
         "gamepad.py",

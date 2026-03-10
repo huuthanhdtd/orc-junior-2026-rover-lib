@@ -1,5 +1,5 @@
 <xml xmlns="https://developers.google.com/blockly/xml" id="toolbox" style="display: none">
-  <category name="ROBOCON" colour="#cb2026" icon="flag">
+  <category name="ROBOCON J" colour="#203fcb" icon="truck">
     <label text="Dò line" web-class="blockLabelStyle"></label>
     <block type="robocon_follow_line_until_cross">
       <value name="speed">
@@ -89,6 +89,7 @@
     <block type="remote_control_on_button_pressed" />
     <block type="remote_control_read_button" />
     <block type="remote_control_read_joystick" />
+    <block type="gamepad_turbo_btn" />
 
     <sep gap="30"></sep>
     <label text="Dò line nâng cao" web-class="blockLabelStyle"></label>
